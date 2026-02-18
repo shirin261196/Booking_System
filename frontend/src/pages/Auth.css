@@ -1,0 +1,176 @@
+/* Auth layout: dark grey background, header, white panel */
+.auth-page {
+  min-height: 100vh;
+  background-color: #6a6a6a;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.auth-header {
+  position: absolute;
+  top: 24px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.auth-header--left {
+  left: 24px;
+}
+
+.auth-header--right {
+  right: 24px;
+}
+
+.auth-header-text {
+  color: #e5e5e5;
+}
+
+/* White panel */
+.auth-panel {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px 32px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.auth-panel--signup {
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.auth-title {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form-container {
+  background-color: #f2f2f2;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form-container--signup {
+  gap: 16px;
+}
+
+.auth-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+}
+
+.auth-input::placeholder {
+  color: #999;
+}
+
+/* Sign up: first name / last name row */
+.auth-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.auth-field .auth-label {
+  margin-bottom: 6px;
+}
+
+/* Contact number: country code + number */
+.auth-contact-row {
+  display: flex;
+  gap: 12px;
+}
+
+.auth-input--country {
+  width: 90px;
+  flex-shrink: 0;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+}
+
+.auth-input--phone {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Link below form */
+.auth-link-text {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.auth-link-text a {
+  color: #6b21a8;
+  font-weight: 500;
+}
+
+/* Button */
+.auth-button {
+  width: 100%;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #6b21a8;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.auth-button:hover:not(:disabled) {
+  background-color: #581c87;
+}
+
+.auth-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  margin: 0;
+  font-size: 14px;
+  color: #b91c1c;
+  text-align: center;
+}

@@ -1,0 +1,128 @@
+.scheduled-classes-loading {
+  text-align: center;
+  padding: 48px;
+  font-size: 18px;
+}
+
+.scheduled-classes-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.scheduled-classes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.scheduled-classes-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.add-new-slot-btn {
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: #6b21a8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-new-slot-btn:hover {
+  background: #581c87;
+}
+
+.scheduled-classes-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.scheduled-classes-empty {
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #6b21a8;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.scheduled-month-block {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.scheduled-month-title {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.scheduled-slots-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.scheduled-slot-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.scheduled-slot-delete {
+  padding: 6px 14px;
+  font-size: 13px;
+  background: #fff;
+  border: 1px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #333;
+}
+
+.scheduled-slot-delete:hover:not(:disabled) {
+  background: #f5f5f5;
+}
+
+.scheduled-slot-delete:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.scheduled-slot-card {
+  width: 140px;
+  padding: 20px 16px;
+  background: #e9d5ff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.scheduled-slot-day-topic {
+  font-size: 13px;
+  color: #333;
+}
+
+.scheduled-slot-date {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
